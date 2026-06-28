@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FIFA World Cup Bracket Visualizer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="title-lockup">
+        <div>
+          <p class="eyebrow">2026 Match Explorer</p>
+          <h1><span class="title-mark" aria-hidden="true">⚽</span>FIFA World Cup Bracket</h1>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="contentLayout" class="content-layout">
+        <section id="groupsPanel" class="panel groups-panel" aria-labelledby="groupsTitle">
+          <div class="section-heading">
+            <div>
+              <h2 id="groupsTitle">Group stage</h2>
+            </div>
+            <button id="toggleGroups" class="rail-button" type="button" aria-label="Collapse group stage" title="Collapse group stage">
+              <span aria-hidden="true">‹</span>
+            </button>
+          </div>
+          <div id="groupsBody">
+            <div id="groupsGrid" class="groups-grid"></div>
+          </div>
+        </section>
+
+        <section id="collapsedGroupsPanel" class="panel collapsed-groups-panel hidden" aria-label="Group stage controls">
+          <button id="showGroups" class="rail-button vertical-rail-button" type="button" aria-label="Show group stage" title="Show group stage">
+            <span aria-hidden="true">›</span>
+            <span class="rail-label">Groups</span>
+          </button>
+        </section>
+
+        <section class="panel bracket-panel" aria-labelledby="bracketTitle">
+          <div class="section-heading">
+            <h2 id="bracketTitle">Knockout bracket</h2>
+          </div>
+          <div id="bracket" class="bracket" aria-live="polite"></div>
+        </section>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
